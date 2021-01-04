@@ -93,12 +93,12 @@ explanation
 | `    ꦒꦤ꧀ꦠꦶ꧌ꦲ꧍꧈ꦠꦩ꧀ꦧꦃ꧇꧑꧇꧉`        | `    ganti (ꦲ), tambah 1.`| `    (ꦲ) := ꦲ+1` |
 | `ꦢꦶꦭꦏꦺꦴꦏ꧀ꦲꦏꦺ꧉`           | `dilakokake`               | `}`               |
 
-Loop can be exitted with the keyword `ꦫꦩ꧀ꦥꦸꦁ꧉ (rampung.)`.
+Loop can be exited with the keyword `ꦫꦩ꧀ꦥꦸꦁ꧉ (rampung.)`.
 | Keyword       | in latin   | Description |
 | ------------- | ---------- | ----------- |
 | ꦫꦩ꧀ꦥꦸꦁ          | rampung   | break out of loop       |
 
-Conditional if can be done using while and breaking the loop after task finished. For example
+Conditional if can be constructed using while loop and breaking the loop after. For example
 <pre>ꦤꦭꦶꦏꦠꦏ꧀ꦱꦶꦃ꧌ꦕ꧍꧉
 	...instructions..
 	ꦫꦩ꧀ꦥꦸꦁ꧉
