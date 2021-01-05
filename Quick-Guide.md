@@ -49,7 +49,8 @@ Initialization and value setting done this way must be done with literals, for e
 ### Printing
 To print a value of an existing variable, use the keyword `ꦠꦸꦭꦶꦱ꧀ (tulis)`, followed by **variable name**, and always end it with `꧉`. \
 For example `ꦠꦸꦭꦶꦱ꧀꧌ꦲ꧍꧉``(tulis ꧌ꦲ꧍.)` will print the value of `꧌ꦲ꧍`. \
-You can also print a literal, for example `ꦠꦸꦭꦶꦱ꧀꧊ꦠꦸꦭꦶꦱꦤ꧀꧊꧉` `(tulis "ꦠꦸꦭꦶꦱꦤ꧀").` will print `ꦠꦸꦭꦶꦱꦤ꧀`. And `ꦠꦸꦭꦶꦱ꧀꧇꧑꧒꧇꧉` `(tulis 12.)` will print `12`.
+You can also print a literal, for example `ꦠꦸꦭꦶꦱ꧀꧊ꦠꦸꦭꦶꦱꦤ꧀꧊꧉` `(tulis "ꦠꦸꦭꦶꦱꦤ꧀").` will print `ꦠꦸꦭꦶꦱꦤ꧀`. And `ꦠꦸꦭꦶꦱ꧀꧇꧑꧒꧇꧉` `(tulis 12.)` will print `12`. \
+To print a new line you can use `ꦒꦫꦶꦱꦚꦂ꧉ (garis anyar)` or `ꦧꦫꦶꦱꦚꦂ꧉ (baris anyar)`.
 
 ***
 
